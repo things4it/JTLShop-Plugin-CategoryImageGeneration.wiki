@@ -2,7 +2,8 @@ Welcome to the JTLShop-Plugin-CategoryImageGeneration wiki!
 
 # Releases/Changelog
 
-Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageGeneration/releases)
+Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageGeneration/releases).
+Note: If you download a release from there, you have to change the plugin-folder name to ``t4it_category_image_generation``.
 
 # Upcomming Features
 

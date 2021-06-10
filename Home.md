@@ -4,10 +4,6 @@ Welcome to the JTLShop-Plugin-CategoryImageGeneration wiki!
 
 Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageGeneration/releases)
 
-# Features
-
-TODO
-
 # Upcomming Features
 
 * use only the first article-image

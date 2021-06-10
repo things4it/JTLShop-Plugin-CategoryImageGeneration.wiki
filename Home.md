@@ -8,7 +8,6 @@ Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageG
 
 # Upcomming Features
 
-* make max article images which should be used for image generation configureable (1 to 3)
 * provide different formats, for example
   * 2 images: in a row, on top of each other, displaced, ...
   * 3 images: in a row, on top of each other, displaced, ...

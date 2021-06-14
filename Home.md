@@ -12,3 +12,12 @@ Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageG
   * 2 images: in a row, on top of each other, displaced, ...
   * 3 images: in a row, on top of each other, displaced, ...
 * provide 4 images
+
+# Troubleshooting
+
+## Generated images are not displayed
+
+1. Clear your browser cache / Check your shop in a "incognito"-window
+2. In the Shop-Backend
+    * clear the template cache (System->Cache)
+    * clear the category-image cache (Troubleshooting->Images)

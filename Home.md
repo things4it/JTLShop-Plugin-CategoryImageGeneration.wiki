@@ -9,15 +9,16 @@ Welcome to the JTLShop-Plugin-CategoryImageGeneration wiki!
 
 I hope it is "self explanatory" - if not contact me :).
 
-Currently there is only one "reasonable" mode/strategy for the image placement. 
-The mode "Verdreht versetzt (für Demonstrationszwecke der Erweiterbarkeit)"/"Flipped Offset (for demonstration of the extensibility)" is, as it named , only implemented to the demonstrate the extendability of the plugin.
+Currently there is only one "reasonable" mode/strategy for the image placement.
+ 
+The mode "Verdreht versetzt (für Demonstrationszwecke der Erweiterbarkeit)"/"Flipped Offset (for demonstration of the extensibility)" is, as it named, only implemented to the demonstrate the extendability of the plugin.
 
 **Note**: Changes here will drop and recreate all generated images at the next cron-job run
 
 ### 3. Test your configuration via "Re-Create acategory image"-Tab
 
 For Testing you can use the "Bild neu generieren (einzeln)"/"Re-Create acategory image"-Tab.
-The you can generate a image for a given category.
+There you can generate/override a image for a given category with the current settings.
 
 ![image](https://user-images.githubusercontent.com/14175881/126079754-54bc3173-9a2b-4aae-9894-ab87b3d5e720.png)
 

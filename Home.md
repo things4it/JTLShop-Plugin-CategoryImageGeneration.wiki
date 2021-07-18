@@ -27,6 +27,10 @@ There you can generate/override a image for a given category with the current se
 By default, the cron-job starts at 00:00. Adjust it to your needs.
 Dependent on the count of categories - generation could take some time.
 
+### 5. Enjoy the generated images
+
+![image](https://user-images.githubusercontent.com/14175881/126080112-1c1ae066-8908-45f6-be13-5251dde00fb0.png)
+
 # Releases/Changelog
 
 Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageGeneration/releases) and documented in the [JTL-Forum](https://forum.jtl-software.de/threads/plugin-fuer-kategorie-bild-generierung.158872/)

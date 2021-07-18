@@ -29,6 +29,7 @@ Dependent on the count of categories - generation could take some time.
 
 ### 5. Enjoy the generated images
 
+For example:
 ![image](https://user-images.githubusercontent.com/14175881/126080112-1c1ae066-8908-45f6-be13-5251dde00fb0.png)
 
 # Releases/Changelog

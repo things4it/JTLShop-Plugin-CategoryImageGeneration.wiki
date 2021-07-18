@@ -27,6 +27,9 @@ There you can generate/override a image for a given category with the current se
 By default, the cron-job starts at 00:00. Adjust it to your needs.
 Dependent on the count of categories - generation could take some time.
 
+To check the progress, you can check the logs.
+The logs are prefixed with "Category-Image-Generation-CronJob"
+
 ### 5. Enjoy the generated images
 
 For example:

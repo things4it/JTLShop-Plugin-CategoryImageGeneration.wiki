@@ -1,5 +1,28 @@
 Welcome to the JTLShop-Plugin-CategoryImageGeneration wiki!
 
+# How-To
+
+### 1. Just install it in your JTL-Shop >= v5.0.0
+### 2. Adjust the Configuration
+
+![image](https://user-images.githubusercontent.com/14175881/126079660-a12e0395-6e06-464b-9c80-6605edbc11dd.png)
+
+I hope it is "self explanatory" - if not contact me :)
+
+**Note**: Changes here will drop and recreate all generated images at the next cron-job run
+
+### 3. Test your configuration
+
+For Testing you can use the "Bild neu generieren (einzeln)"/"Re-Create acategory image"-Tab.
+The you can generate a image for a given category.
+
+![image](https://user-images.githubusercontent.com/14175881/126079754-54bc3173-9a2b-4aae-9894-ab87b3d5e720.png)
+
+### 4. Let the cron-job do the job
+
+By default, the cron-job starts at 00:00. Adjust it to your needs.
+Dependent on the count of categories - generation could take some time.
+
 # Releases/Changelog
 
 Managed by [git-tags](https://github.com/things4it/JTLShop-Plugin-CategoryImageGeneration/releases) and documented in the [JTL-Forum](https://forum.jtl-software.de/threads/plugin-fuer-kategorie-bild-generierung.158872/)
